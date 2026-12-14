@@ -2,6 +2,10 @@
 
 ## Next
 
+## 2026-12-11.01 (Date: 2026-12-14)
+
+- Added black to aux LED colors
+
 ## 2026-10-26.01 (Date: 2026-10-29)
 
 - Added aux LED breathing patterns
