@@ -2818,18 +2818,29 @@ node[
 { [on background layer]
     \node (Aux LED Color from OFF right Lockout)[
         advancedconfig,
-        above right=1.2cm and 3.3cm of Lockout.center,
+        above right=1.1cm and 3.3cm of Lockout.center,
         anchor=south
     ]
     {
         \firstline{Aux LED Color\inherited{}}
-        Red \nextaux{} Yellow \nextaux{} Green \nextaux{}
-        Cyan \nextaux{}\\
-        Blue \nextaux{} Purple \nextaux{} White \nextaux{}\\
+        Black \nextaux{} Red \nextaux{} Yellow \nextaux{}
+        Green \nextaux{}\\
+        Cyan \nextaux{} Blue \nextaux{} Purple \nextaux{}
+        White \nextaux{}\\
         Disco \nextaux{} Rainbow \nextaux{}
         \textboxvoltageadv{} \nextauxagain{}
     };
 }
+
+% Aux LED Color from OFF right Lockout extra node Black
+\node (Aux LED Color from OFF right Lockout extra node Black)[
+    above=0.05cm of Aux LED Color from OFF right Lockout.north west,
+    anchor=south west,
+    inner xsep=0.05cm,
+    inner ysep=0cm,
+    align=left
+]
+{\infotextadvanced{Black: only single-color button LEDs}};
 
 % Aux LED settings extra node in Off
 \node (Aux LED settings extra node in Off)[
@@ -2881,7 +2892,7 @@ node[
 \node (Aux LED Pattern from OFF right Lockout)[
     advancedconfig,
     above=\nodespacev of
-    Aux LED Color from OFF right Lockout.north west,
+    Aux LED Color from OFF right Lockout extra node Black.north west,
     anchor=south west
 ]
 {
@@ -2913,7 +2924,7 @@ node[
 ]
 node[
     advancedbutton,
-    pos=0.7
+    pos=0.75
 ]
 {7C} (Aux LED Pattern from OFF right Lockout.east);
 
@@ -2926,7 +2937,7 @@ node[
 ]
 node[
     advancedbutton,
-    pos=0.7
+    pos=0.75
 ]
 {7C} (Aux LED Pattern from OFF right Lockout.west);
 
@@ -3240,7 +3251,7 @@ at (current page text area.north east)[
 {
     \Huge\textbf{Andúril 2 UI\hspace*{0.15pt}}\\[8pt]
     % +0.15pt for more width than Aux LED Color for Voltage
-    \normalsize Release 2026-10-26\\[4pt]
+    \normalsize Release 2026-12-11\\[4pt]
     Diagram Release 01
     \spacingv
     https://github.com/dirtydancing/\\
